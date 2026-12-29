@@ -17,9 +17,9 @@ export const brandConfig = {
     muted: '#B1A49C'
   },
   contact: {
-    whatsappNumber: null as string | null,
-    whatsappMessage: null as string | null,
-    email: null as string | null,
+    whatsappNumber: '2349020387508',
+    whatsappMessage: "Hello Gumeroline, I'd like to make an enquiry about your collection.",
+    email: 'hello@gumeroline.xyz',
     instagramUrl: null as string | null,
   },
   copy: {
