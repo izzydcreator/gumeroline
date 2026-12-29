@@ -16,25 +16,27 @@ export default function SiteFooter() {
         <small className="site-footer-copyright">
           © {new Date().getFullYear()} {brandConfig.name}. All rights reserved.
         </small>
-        {(whatsappHref || emailHref || instagramUrl) && (
-          <nav className="site-footer-socials" aria-label="Contact and social links">
-            {whatsappHref && (
-              <a href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label={`Chat with ${brandConfig.name} on WhatsApp`} title="WhatsApp">
-                <MessageCircle aria-hidden="true" />
-              </a>
-            )}
-            {emailHref && (
-              <a href={emailHref} aria-label={`Email ${brandConfig.name}`} title="Email">
-                <Mail aria-hidden="true" />
-              </a>
-            )}
-            {instagramUrl && (
-              <a href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label={`${brandConfig.name} on Instagram`} title="Instagram">
-                <Instagram aria-hidden="true" />
-              </a>
-            )}
-          </nav>
-        )}
+        <nav className="site-footer-socials" aria-label="Contact and social links">
+          {whatsappHref && (
+            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label={`Chat with ${brandConfig.name} on WhatsApp`} title="WhatsApp">
+              <MessageCircle aria-hidden="true" />
+            </a>
+          )}
+          {emailHref && (
+            <a href={emailHref} aria-label={`Email ${brandConfig.name}`} title="Email">
+              <Mail aria-hidden="true" />
+            </a>
+          )}
+          {instagramUrl ? (
+            <a href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label={`${brandConfig.name} on Instagram`} title="Instagram">
+              <Instagram aria-hidden="true" />
+            </a>
+          ) : (
+            <a aria-label="Instagram link to be added" aria-disabled="true" title="Instagram link will be added when the store is purchased">
+              <Instagram aria-hidden="true" />
+            </a>
+          )}
+        </nav>
       </div>
     </footer>
   );
